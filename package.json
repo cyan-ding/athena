@@ -31,7 +31,7 @@
     "lightweight-charts": "^5.0.9",
     "livekit-client": "^2.15.14",
     "lucide-react": "^0.552.0",
-    "next": "16.0.1",
+    "next": "16.0.10",
     "openai": "^6.7.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",
